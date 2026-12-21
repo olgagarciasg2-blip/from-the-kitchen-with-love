@@ -1,0 +1,235 @@
+/* From the Kitchen with Love - Website Colors */
+
+body {
+    background-color: #FFF4E6;
+    color: #092F50;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+header {
+    background-color: #FFF4E6;
+    color: #092F50;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+nav {
+    background-color: #092F50;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+footer {
+    background-color: #092F50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+/* Elegant website title */
+header h1 {
+    font-family: "Brush Script MT", "Segoe Script", cursive;
+    font-size: 4rem;
+    letter-spacing: 3px;
+    font-weight: normal;
+    color: #092F50;
+    margin: 0;
+}
+/* Welcome section */
+.welcome {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #FFF4E6;
+    line-height: 1.7;
+}
+
+.welcome h2 {
+      color: #092F50;
+    font-size: 2rem;
+    margin-top: 0;
+    }
+/* Featured Recipe section */
+.featured-recipe {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #EED7B3;
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+.featured-recipe h2 {
+    color: #092F50;
+    margin-top: 0;
+}
+
+.featured-recipe h3 {
+    color: #98521F;
+}
+
+.featured-recipe h3 {
+    color: #98521F;
+}
+ /* Recipe category cards */
+.recipe-categories {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.recipe-categories h2 {
+    color: #092F50;
+    text-align: center;
+}
+
+.recipe-categories > ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.recipe-categories > ul > li {
+    background-color: #EED7B3;
+    border: 2px solid #98521F;
+    border-radius: 12px;
+    text-align: center;
+    padding: 30px 12px;
+}
+
+.recipe-categories a {
+    color: #092F50;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Homepage chocolate cake image */
+.welcome-with-image img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 12px;
+}
+
+/* Homepage welcome layout */
+.welcome-with-image {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.welcome-text {
+    flex: 1 1 300px;
+}
+
+.welcome-with-image img {
+    flex: 1 1 300px;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Recipe category photographs */
+.recipe-categories li img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* Vanilla cake ingredients and photograph */
+.cake-ingredients-layout {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.cake-ingredients-text {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.cake-ingredients-layout img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 12px;
+    margin: 0 auto;
+}
+
+/* Add comfortable spacing to cake ingredients */
+.cake-ingredients-layout {
+    padding-left: 25px;
+    padding-right: 20px;
+}
+
+/* Spacing for vanilla cake instructions */
+main > h4,
+main > ol {
+    margin-left: 25px;
+    margin-right: 20px;
+}
+
+main > ol {
+    padding-left: 25px;
+    line-height: 1.6;
+}
+
+/* Cinnamon rolls photograph layout */
+
+.cake-ingredients-layout img {
+    max-width: 380px;
+    margin-left: 20px;}
+
+    /* Decorative homepage header images */
+header .header-blueberries {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 120px;
+    height: auto;
+}
+
+header .header-rolling-pin {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 120px;
+    max-width: 25%;
+    height: auto;
+    transform: none;
+    z-index: 1;
+}
+
+/* Hide decorations on smaller screens */
+@media (max-width: 700px) {
+    header .header-logo,
+    header .header-rolling-pin {
+        display: none;
+    }
+}
+/* Chef's hat logo */
+header .header-logo {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 90px;
+    height: auto;
+    z-index: 2;
+}
